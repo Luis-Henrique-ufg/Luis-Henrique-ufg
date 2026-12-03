@@ -1,78 +1,57 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Luis Henrique</h1>
 
-# Luis Henrique
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-### Estudante de Engenharia de Software @UFG
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?lines=Engenharia+de+Software+-+Universidade+Federal+de+Goi%C3%A1s;Desenvolvedor+de+Software;JavaScript+%7C+TypeScript+%7C+C+%7C+Go&font=Fira+Code&size=16&color=E6EDF3&vCenter=true&width=700&height=40" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?lines=Engenharia+de+Software+-+Universidade+Federal+de+Goi%C3%A1s;Desenvolvedor+de+Software;JavaScript+%7C+TypeScript+%7C+C+%7C+Go&font=Fira+Code&size=16&color=24292F&vCenter=true&width=700&height=40" />
-  <img src="https://readme-typing-svg.demolab.com/?lines=Engenharia+de+Software+-+Universidade+Federal+de+Goi%C3%A1s;Desenvolvedor+de+Software;JavaScript+%7C+TypeScript+%7C+C+%7C+Go&font=Fira+Code&size=16&color=E6EDF3&vCenter=true&width=700&height=40" alt="Typing SVG" />
-</picture>
-
-<br/>
-
-![Profile Views](https://api.visitorbadge.io/api/visitors?path=Luis-Henrique-ufg&label=Views&labelColor=555555&countColor=0969da&style=flat-square)
-![GitHub Followers](https://img.shields.io/github/followers/Luis-Henrique-ufg?color=0969da&style=flat-square)
-![GitHub Stars](https://img.shields.io/github/stars/Luis-Henrique-ufg?color=0969da&style=flat-square)
-
-</div>
-
----
-
-### Estatísticas
-
+## 📊 GitHub Stats & Trophies
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-mu.vercel.app/api?username=Luis-Henrique-ufg&custom_title=Luis+Henrique&show_icons=true&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-mu.vercel.app/api?username=Luis-Henrique-ufg&custom_title=Luis+Henrique&show_icons=true&hide_border=true&bg_color=00000000&title_color=0969da&text_color=24292f&icon_color=0969da" />
-    <img src="https://github-readme-stats-eight-mu.vercel.app/api?username=Luis-Henrique-ufg&custom_title=Luis+Henrique&show_icons=true&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="GitHub Stats" />
-  </picture>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=luis-henrique-ufg"><img src="https://www.gitskins.com/api/section/stats?username=luis-henrique-ufg&theme=github-dark&mode=dark" alt="luis-henrique-ufg's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=luis-henrique-ufg&theme=nightowl&hide_border=true&cache_seconds=86400" alt="luis-henrique-ufg's GitHub Streak" width="49%" />
 </p>
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=luis-henrique-ufg&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=luis-henrique-ufg&theme=github-dark&mode=dark" alt="Luis Henrique's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=luis-henrique-ufg&theme=github-dark&mode=dark" alt="luis-henrique-ufg's Activity Graph" />
+</p>
 
-### Projetos em Destaque
+## 🛠️ Languages & Tools
+
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=luis-henrique-ufg&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=luis-henrique-ufg&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=luis-henrique-ufg&theme=github-dark&mode=dark" />
+</picture>
 
 <div align="center">
-
-| Projeto | Descrição | Link |
-| :---: | :--- | :---: |
-| **Rhyme** | Sistema de gestão de transporte universitário | [GitHub](https://github.com/Luis-Henrique-ufg/Rhyme) |
-| **Receitas** | Aplicação web para gerenciamento de cursos em vídeo | [GitHub](https://github.com/Luis-Henrique-ufg/Receitas) |
-| **ip-2026-01** | Exercícios e algoritmos em Go | [GitHub](https://github.com/Luis-Henrique-ufg/ip-2026-01) |
-
+  <!---->
 </div>
 
----
-
-### Tecnologias & Ferramentas
-
-<div align="center">
-
-#### Linguagens
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-#### Ferramentas & Ambiente
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-</div>
-
----
-
-### Contato
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-Enviar%20Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jesus_oliveira@discente.ufg.br)
-[![GitHub](https://img.shields.io/badge/GitHub-Luis--Henrique--ufg-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Luis-Henrique-ufg)
-
-</div>
+<p align="center"><sub>Luis Henrique · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=luis-henrique-ufg">GitSkins</a></sub></p>
